@@ -1,0 +1,5 @@
+{
+  "name": "VitaTrack: Skeuomorphic Health Companion",
+  "description": "A daily calorie and water tracker with AI-powered food analysis and a tactile, skeuomorphic interface.",
+  "requestFramePermissions": ["camera"]
+}
